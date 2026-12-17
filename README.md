@@ -1,6 +1,8 @@
+<h1 align="center">Web Developer</h1>
+
 <p align="center">
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3500&pause=1200&color=10B981&center=true&vCenter=true&width=620&lines=Web+Developer;Shopify+%C2%B7+WooCommerce+%C2%B7+WordPress;TypeScript+%C2%B7+React+%C2%B7+Next.js;Where+tech+meets+concept" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3500&pause=1200&color=10B981&center=true&vCenter=true&width=800&height=60&lines=Shopify+%C2%B7+WooCommerce+%C2%B7+WordPress;TypeScript+%C2%B7+React+%C2%B7+Next.js;From+technical+concept+to+launch" alt="Typing SVG" />
 </a>
 </p>
 
@@ -12,7 +14,8 @@
 <br />
 
 <p align="center">
-Web developer. I build websites and web projects from technical concept to go-live.
+<b>Websites and digital platforms, built for quality, performance and maintainability.</b><br />
+I support projects from technical concept through implementation to launch.
 </p>
 
 <br />
