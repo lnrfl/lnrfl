@@ -1,16 +1,62 @@
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3500&pause=1200&color=10B981&center=true&vCenter=true&width=620&lines=E-Commerce+Developer;Shopify+%C2%B7+WooCommerce+%C2%B7+WordPress;TypeScript+%C2%B7+React+%C2%B7+Next.js;Where+tech+meets+concept" alt="Typing SVG" />
+  </a>
+</p>
 
-#  💻 Tech Stack
+<p align="center">
+  <a href="https://www.linkedin.com/in/florian-lener-30b0ba216"><img src="https://img.shields.io/badge/LinkedIn-Connect-10B981?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/9%2B%20years-Web%20Development-1F2937?style=flat-square" alt="Experience" />
+</p>
 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)  ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Gatsby](https://img.shields.io/badge/Gatsby-%23663399.svg?style=for-the-badge&logo=gatsby&logoColor=white) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=material-ui&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=for-the-badge&logo=npm&logoColor=white) ![Threejs](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobeillustrator-%23FF9A00.svg?style=for-the-badge&logo=adobeillustrator&logoColor=white) ![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-49021F?style=for-the-badge&logo=adobeindesign&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobephotoshop-%2331A8FF.svg?style=for-the-badge&logo=adobephotoshop&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) ![Babel](https://img.shields.io/badge/Babel-F9DC3e?style=for-the-badge&logo=babel&logoColor=black) ![Confluence](https://img.shields.io/badge/confluence-%23172BF4.svg?style=for-the-badge&logo=confluence&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white) ![ElasticSearch](https://img.shields.io/badge/-ElasticSearch-005571?style=for-the-badge&logo=elasticsearch) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+<br />
 
-# 📊 GitHub Stats :
+```ts
+const developer = {
+  role: "Web & E-Commerce Developer",
+  focus: ["Shopify", "WooCommerce", "WordPress"],
+  strength: "From technical concept to go-live",
+  tools: ["Claude Code", "Git", "Vercel"],
+  openTo: ["interesting projects", "good conversations about tech & commerce"],
+};
+```
 
-![](https://github-readme-stats.vercel.app/api?username=lnrfl&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=lnrfl&theme=tokyonight&hide_border=true)<br/>
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=myusername&hide=ruby&theme=tokyonight&hide_border=true)
+<br />
 
+### Stack
 
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,sass,graphql,php,wordpress&perline=9" alt="Stack" />
+</p>
 
-## 🏆 GitHub Trophies
+<p>
+  <img src="https://img.shields.io/badge/Shopify-10B981?style=flat-square&logo=shopify&logoColor=white" alt="Shopify" />
+  <img src="https://img.shields.io/badge/WooCommerce-1F2937?style=flat-square&logo=woocommerce&logoColor=white" alt="WooCommerce" />
+  <img src="https://img.shields.io/badge/Claude%20Code-1F2937?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" />
+</p>
 
-![](https://github-trophies.vercel.app/?username=lnrfl&theme=radical&no-frame=true&no-bg=false&margin-w=4)
+<p>
+  <img src="https://skillicons.dev/icons?i=git,vercel,netlify,jira,confluence&perline=9" alt="Tools" />
+</p>
+
+<br />
+
+### Activity
+
+<p>
+  <img src="https://streak-stats.demolab.com/?user=lnrfl&hide_border=true&background=0D1117&ring=10B981&fire=10B981&currStreakLabel=10B981&currStreakNum=E5E7EB&sideNums=E5E7EB&sideLabels=9CA3AF&dates=6B7280&stroke=1F2937" alt="Contribution streak" />
+</p>
+
+<br />
+
+### What I believe in
+
+- Great shops come from the interplay of concept, code and conversion, never from just one.
+- Clean deployment workflows save more time than any plugin.
+- AI speeds things up, but it doesn't replace understanding what you build.
+
+<br />
+
+<p align="center">
+  <sub>Built with coffee, TypeScript and a pinch of pragmatism.</sub>
+</p>
