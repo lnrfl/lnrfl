@@ -2,7 +2,7 @@
 
 <p align="center">
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3500&pause=1200&color=10B981&center=true&vCenter=true&width=800&height=60&lines=Shopify+%C2%B7+WooCommerce+%C2%B7+WordPress;TypeScript+%C2%B7+React+%C2%B7+Next.js;From+technical+concept+to+launch" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3500&pause=1200&color=10B981&center=true&vCenter=true&width=900&height=70&lines=Websites+and+digital+platforms;Built+for+quality+and+performance;Clean+code.+Clear+concepts." alt="Typing SVG" />
 </a>
 </p>
 
@@ -13,9 +13,11 @@
 
 <br />
 
-<h3 align="center">Websites and digital platforms, built for quality, performance and maintainability.</h3>
-
 <h3 align="center">I ship projects from technical concept to launch.</h3>
+
+<p align="center">
+<sub>Concept, implementation and deployment, with a focus on maintainable solutions.</sub>
+</p>
 
 <br />
 
