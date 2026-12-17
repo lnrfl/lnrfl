@@ -31,19 +31,12 @@
 
 ### Stack
 
-<p>
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,sass,graphql,php,wordpress&perline=9" alt="Stack" />
-</p>
-
-<p>
-<img src="https://img.shields.io/badge/Shopify-10B981?style=flat-square&logo=shopify&logoColor=white" alt="Shopify" />
-<img src="https://img.shields.io/badge/WooCommerce-1F2937?style=flat-square&logo=woocommerce&logoColor=white" alt="WooCommerce" />
-<img src="https://img.shields.io/badge/Claude%20Code-1F2937?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" />
-</p>
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,vercel,netlify,jira,confluence&perline=9" alt="Tools" />
-</p>
+| Area | Technologies |
+| :-- | :-- |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,sass,graphql&perline=9" alt="Frontend" /> |
+| **CMS & Commerce** | <img src="https://skillicons.dev/icons?i=php,wordpress&perline=9" alt="CMS" /> <img src="https://img.shields.io/badge/Shopify-10B981?style=flat-square&logo=shopify&logoColor=white" alt="Shopify" /> <img src="https://img.shields.io/badge/WooCommerce-1F2937?style=flat-square&logo=woocommerce&logoColor=white" alt="WooCommerce" /> |
+| **Tooling & Hosting** | <img src="https://skillicons.dev/icons?i=nodejs,npm,git,github,vercel,netlify&perline=9" alt="Tooling" /> |
+| **AI** | <img src="https://img.shields.io/badge/Claude%20Code-1F2937?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" /> |
 
 <br />
 
