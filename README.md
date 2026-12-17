@@ -1,5 +1,3 @@
-<h1 align="center">Web Developer</h1>
-
 <p align="center">
 <a href="https://git.io/typing-svg">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3500&pause=1200&color=10B981&center=true&vCenter=true&width=900&height=70&lines=Websites+and+digital+platforms;Built+for+quality+and+performance;Clean+code.+Clear+concepts." alt="Typing SVG" />
