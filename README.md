@@ -13,10 +13,9 @@
 
 <br />
 
-<p align="center">
-<b>Websites and digital platforms, built for quality, performance and maintainability.</b><br />
-I support projects from technical concept through implementation to launch.
-</p>
+<h3 align="center">Websites and digital platforms, built for quality, performance and maintainability.</h3>
+
+<h3 align="center">I ship projects from technical concept to launch.</h3>
 
 <br />
 
